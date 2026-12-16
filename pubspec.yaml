@@ -2,6 +2,8 @@ name: nidef_fonts
 description: A Flutter package to use fonts from nidef.et. Supports HTTP fetching, caching, and asset bundling.
 version: 0.1.0
 homepage: https://nidef.et
+repository: https://github.com/DagmawiIsaiah/nidef_fonts
+
 topics:
   - font
   - fonts
