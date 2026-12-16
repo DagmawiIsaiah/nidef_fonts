@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Point the package repository at https://github.com/Suba-Labs-PLC/nidef_fonts.
+
 ## 0.1.0
 
 - Initial release.
